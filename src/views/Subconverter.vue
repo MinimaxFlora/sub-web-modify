@@ -201,10 +201,10 @@
           <path d="m8 14 9.1-6.7M9.5 18.5 11 14l7.6-6.7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
       </button>
-      <button class="subconverter-social-btn" type="button" @click="gotoYouTuBe" aria-label="YouTube" title="YouTube">
+      <button class="subconverter-social-btn" type="button" @click="gotoBlog" aria-label="博客" title="博客">
         <svg viewBox="0 0 24 24" fill="none" class="subconverter-social-btn__icon" aria-hidden="true">
-          <rect x="3.5" y="6" width="17" height="12" rx="4.2" stroke="currentColor" stroke-width="1.7"/>
-          <path d="m10 9.4 5.5 2.7-5.5 2.7V9.4Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+          <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+          <path d="M4 18.5V5.5M20 18H6.5A2.5 2.5 0 0 0 4 20.5" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
         </svg>
       </button>
       <button class="subconverter-social-btn subconverter-social-btn--theme" type="button" @click="change" aria-label="切换主题">
@@ -309,7 +309,7 @@ const configUploadBackend = process.env.VUE_APP_CONFIG_UPLOAD_BACKEND + '/sub.ph
 const basicVideo = process.env.VUE_APP_BASIC_VIDEO
 const advancedVideo = process.env.VUE_APP_ADVANCED_VIDEO
 const tgBotLink = process.env.VUE_APP_BOT_LINK
-const yglink = process.env.VUE_APP_YOUTUBE_LINK
+const blogLink = 'https://blog.tatalvpai.vip/'
 const bzlink = process.env.VUE_APP_BILIBILI_LINK
 export default {
   data() {
@@ -929,8 +929,8 @@ export default {
     gotoBiliBili() {
       window.open(bzlink);
     },
-    gotoYouTuBe() {
-      window.open(yglink);
+    gotoBlog() {
+      window.open(blogLink);
     },
     gotoBasicVideo() {
       this.$alert("别忘了关注友善的肥羊哦！", {
